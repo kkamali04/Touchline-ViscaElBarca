@@ -1,8 +1,8 @@
 {
   "format": "touchline-tracking-replay-v2-source-2",
   "runtime_revision": "2.4.0",
-  "repository_release_revision": "video-comparison-3",
-  "created_utc": "2026-11-17T18:52:11.680423+00:00",
+  "repository_release_revision": "touchline-branding-20261129",
+  "created_utc": "2026-11-29T05:40:31.804966+00:00",
   "files": [
     {
       "path": "REPLAY.md",
@@ -16,13 +16,13 @@
     },
     {
       "path": "docs/REQUIREMENTS_AND_READINESS.md",
-      "bytes": 8886,
-      "sha256": "895523a66d2fbfaa26e9d372a7f2c9ea5cefd2346f18bf8d4a63820b45e72e1d"
+      "bytes": 8719,
+      "sha256": "06e201e47f2f40213e8bf675e10d4a15ccf547776b7a3c4ddae0f005359e7138"
     },
     {
       "path": "docs/TECHNICAL_SUBMISSION.md",
-      "bytes": 9200,
-      "sha256": "098027cecbac3a46791f11d7ff75f6d4c77af25956acdae511cb2e7fc9f82124"
+      "bytes": 9180,
+      "sha256": "917c482edd52fbeb05dc514e81c83200fb869448cfe24df0694548525d68dfe7"
     },
     {
       "path": "docs/VIDEO_COMPARISON.md",
@@ -131,8 +131,8 @@
     }
   ],
   "repository_manifest": "TEAM_REPO_MANIFEST.json",
-  "repository_manifest_sha256": "ce01537dfbbfea38dc09ffafb3d498fb17ea16eb14f52dcf950cc5ae7ff6a374",
-  "supersedes_manifest_sha256": "8affef19dcf66af41183ffac97250cd09e20f801b42d92bd8e48f73213826639",
+  "repository_manifest_sha256": "132d49625f48ab6fb337e5148720a8b142ac9f690c6b7ed2d6cf24c5b14bac85",
+  "supersedes_manifest_sha256": "727351c9fd51b0c0e85fecbfb348cd92b95b6d5ed167e830a898deaeeaea4a07",
   "operational_docs_excluded": [
     "AGENTIC_GOAL.md",
     "PROJECT_STATE.md",
@@ -145,5 +145,5 @@
     "specs/007-rendering-repair/TASKS.md",
     "specs/008-release-hardening/TASKS.md"
   ],
-  "note": "Display2.4.0 optional local native-video timeline/manual Drive preview and honest natural/exact/last-seen rendering. Frozen noise-v2 and source coordinates unchanged; requires independent version-specific acceptance."
+  "note": "Documentation/branding refresh only; viewer runtime remains 2.4.0. Historical runtime acceptance remains version-specific. Source/model/CSV semantics unchanged. New release checks are documentation/package checks."
 }

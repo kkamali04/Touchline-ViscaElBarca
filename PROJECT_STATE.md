@@ -1,3 +1,19 @@
+# Touchline branding and documentation — 2026-11-29
+
+Status: Prepared; independent final acceptance and publication pending.
+
+Objective: rename public kkamali04/ViscaElBarca-Barcelona-hackathon to Touchline-ViscaElBarca, keep team identity and improve resume-facing README/guide presentation using Pinelab/Lastknown format references. Owner authorized rename and GitHub update on November 29. Public visibility, history and collaborator rights are to be preserved. No submission or new scientific experiment is authorized by this task.
+
+Canonical checkout remains C:/college-github/barcelona-possession-hackathon. Initial main/base e7164acf8cab2f2775d46952555177e54fd9de70; fresh git pull --ff-only and setup-git.ps1 completed. Changed release files: README.md; assets/README.md and new touchline-header.svg; docs/AGENT_GUIDE.md, PROJECT_MAP.md, REPOSITORY_SCOPE.md, REQUIREMENTS_AND_READINESS.md, TECHNICAL_SUBMISSION.md and new SETUP.md/PORTFOLIO.md; PACKAGE_MANIFEST.json, TEAM_REPO_MANIFEST.json and REPLAY_MANIFEST.json. These two checkpoints are explicit mutable operational documents. Legacy package scope stays 106; extended public scope is 263 files. Scientific/model/runtime bytes are preserved against the initial base. No source detector or model was added; later broadcast-vision prototype remains separate local source and is explicitly not packaged in this repository.
+
+Current root evidence: GitHub-Markdown preview loaded both images without page overflow at 1440 and 390 CSS px. Fresh public-source export and process launched invented-only demo; browser play/pause, canvas movement, keyboard seeking, Invented tracking and No CSV overlay were checked. Independent read-only static checker reproduced: no new README/setup target/anchor issue; 14 unchanged historical research/spec links refer to excluded controls. No full match, new performance/accuracy benchmark, clean-machine dependency installation or new scientific E2E is claimed. Browser reports no errors and two pre-existing iframe warnings. Current Nsichani collaborator permission was observed as Write; recheck after rename.
+
+Private retained evidence: owner local/rebrand-20261129/PLAN.md, SOURCE_FREEZE.json, root-static-check.json, replay-browser-check.txt, readme-desktop.png/readme-mobile.png and blind/ prospective checklist plus independent scripts/reports. The source freeze holds all public source except these two mutable checkpoints. Browser CLI artifacts moved out of canonical checkout into the private evidence directory.
+
+Next: finish independent blind review, reproduce its scripts; release checkpoint can then record bounded acceptance. Rename remotely through authenticated gh API (connector has no rename/settings tool), update origin/About/topics, verify repository identity/old redirect/branches/Write permission, commit and push only this accepted documentation delta, verify remote main/tree and actual GitHub README rendering. Stop after handoff; do not promote safety branch, publish match assets or rerun closed studies. Rollback uses a reviewed git revert; never force-push or delete history.
+
+---
+
 # COMPLETE — linked video comparison and motion display2.4.0 — 2026-11-17T14:06:50.856341-05:00
 
 The accepted feature is published in commit b4f88d6d0ea65cc82dead57e78fc93ae8171b863.

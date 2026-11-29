@@ -1,5 +1,13 @@
 # Repository scope and provenance
 
+The current public repository is
+[kkamali04/Touchline-ViscaElBarca](https://github.com/kkamali04/Touchline-ViscaElBarca).
+The November 29 branding release updates active links, onboarding and visual
+presentation while preserving scientific, model and viewer runtime bytes.
+Historical dated records retain the original repository names. The later
+broadcast-vision prototype is not part of this curated checkout; see the
+[technical overview](PORTFOLIO.md#two-related-workflows).
+
 The original MVP ZIP has 106 code/model/document members. It excludes actual
 timelines and match assets. Its existing .gitignore is bound by both retained
 legacy manifests, so it remains byte exact. setup-git.ps1 configures the tracked

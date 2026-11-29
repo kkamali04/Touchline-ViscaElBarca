@@ -1,5 +1,9 @@
 # Visual assets
 
+- `touchline-header.svg`: original vector branding illustration created on
+  November 29, 2026. The pitch markers, path and possession bars are invented.
+  It contains no match data, external resources, scripts or team logos. Its
+  accessible title/description identify it as conceptual, not a replay.
 - `replay-demo.png`: screenshot of the comparison viewer with invented tracking,
   an FFmpeg-generated synthetic test-pattern MP4 and no prediction CSV. It
   demonstrates controls and layout, not actual match quality or video correspondence.

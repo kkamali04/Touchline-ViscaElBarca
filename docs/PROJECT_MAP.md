@@ -60,6 +60,7 @@ selected configuration uses weight zero. The frozen transform's location under
 
 | Location | Purpose |
 |---|---|
+| [docs/SETUP.md](SETUP.md), [docs/PORTFOLIO.md](PORTFOLIO.md) | Current Touchline onboarding and technical project overview. The portfolio distinguishes this checkout from the separate broadcast-vision prototype. |
 | [docs/VIEWER_GUIDE.md](VIEWER_GUIDE.md), [REPLAY.md](../REPLAY.md) | Reading the coordinate viewer, launch commands, storage and recovery. |
 | [docs/MORNING_REVIEW.md](MORNING_REVIEW.md), [docs/REQUIREMENTS_AND_READINESS.md](REQUIREMENTS_AND_READINESS.md) | Dated owner review and requirement/submission checks. Recheck mutable facts before action. |
 | [docs/TECHNICAL_SUBMISSION.md](TECHNICAL_SUBMISSION.md) | Technical submission draft; verify registered team details and requirements separately. |
